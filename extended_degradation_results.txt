@@ -1,0 +1,14 @@
+===== 运动模糊实验 =====
+模糊半径=0: Baseline=0.9985 | CenterLoss=0.9981 | 差距=-0.0004
+模糊半径=2: Baseline=0.4269 | CenterLoss=0.7196 | 差距=+0.2927
+模糊半径=4: Baseline=0.2081 | CenterLoss=0.2527 | 差距=+0.0447
+模糊半径=6: Baseline=0.0583 | CenterLoss=0.1125 | 差距=+0.0541
+模糊半径=8: Baseline=0.0308 | CenterLoss=0.0712 | 差距=+0.0403
+
+===== 光照变化实验 =====
+亮度系数=1.0: Baseline=0.9985 | CenterLoss=0.9981 | 差距=-0.0004
+亮度系数=0.7: Baseline=0.9978 | CenterLoss=0.9969 | 差距=-0.0009
+亮度系数=0.5: Baseline=0.9948 | CenterLoss=0.9888 | 差距=-0.0060
+亮度系数=0.3: Baseline=0.9394 | CenterLoss=0.8883 | 差距=-0.0511
+亮度系数=1.5: Baseline=0.9954 | CenterLoss=0.9916 | 差距=-0.0038
+亮度系数=1.8: Baseline=0.9769 | CenterLoss=0.9633 | 差距=-0.0136

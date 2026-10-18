@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Beyond Benchmark Accuracy: Diagnosing and Mitigating Fine-Grained Discrimination Failure in Plant Disease Classification Under Image Degradation"
+authors:
+  - family-names: Dong
+    given-names: Fengrui
+    affiliation: "Shandong Agricultural University"
+year: 2026
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/DFR666/dfr-plant-disease"

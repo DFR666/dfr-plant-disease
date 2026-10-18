@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+
+# Data
+data/
+archive/
+New Plant Diseases Dataset*/
+plantdisease/
+*.zip
+*.tar
+*.tar.gz
+
+# Outputs and logs
+outputs/
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated figures (paper figures Fig1-Fig6 are kept)
+confusion_matrix_baseline.png
