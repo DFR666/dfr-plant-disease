@@ -35,12 +35,19 @@ This project uses the augmented Kaggle **New Plant Diseases Dataset**, derived f
 
 <https://www.kaggle.com/datasets/emmarex/plantdisease>
 
-The images are **not** included in this repository. Download the dataset and update the paths in `dataset.py`:
+The images are **not** included in this repository. Download the dataset and set `PLANT_DATA_ROOT` to the folder that contains `train/` and `valid/`:
 
-```python
-TRAIN_DIR = r"path/to/New Plant Diseases Dataset(Augmented)/train"
-VALID_DIR = r"path/to/New Plant Diseases Dataset(Augmented)/valid"
+```bash
+export PLANT_DATA_ROOT="/path/to/New Plant Diseases Dataset(Augmented)"
 ```
+
+Windows PowerShell:
+
+```powershell
+$env:PLANT_DATA_ROOT="E:\path\to\New Plant Diseases Dataset(Augmented)"
+```
+
+Alternatively, edit the fallback path in `dataset.py`.
 
 Expected layout:
 

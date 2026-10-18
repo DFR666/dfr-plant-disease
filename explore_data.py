@@ -4,8 +4,13 @@ import matplotlib.pyplot as plt
 from PIL import Image
 
 # ===== 配置区：根据你的实际路径修改 =====
-TRAIN_DIR = r"E:\archive\New Plant Diseases Dataset(Augmented)\New Plant Diseases Dataset(Augmented)\train"
-VALID_DIR = r"E:\archive\New Plant Diseases Dataset(Augmented)\New Plant Diseases Dataset(Augmented)\valid"
+# Set PLANT_DATA_ROOT to your local dataset folder, or edit the fallback below.
+DATA_ROOT = os.environ.get(
+    "PLANT_DATA_ROOT",
+    r"E:\archive\New Plant Diseases Dataset(Augmented)\New Plant Diseases Dataset(Augmented)",
+)
+TRAIN_DIR = os.path.join(DATA_ROOT, "train")
+VALID_DIR = os.path.join(DATA_ROOT, "valid")
 
 def count_images_per_class(data_dir):
     """统计每个类别文件夹里的图片数量"""

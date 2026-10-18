@@ -18,7 +18,12 @@ MEAN = [0.485, 0.456, 0.406]
 STD = [0.229, 0.224, 0.225]
 FEAT_DIM = 512
 
-VALID_DIR = r"E:\archive\New Plant Diseases Dataset(Augmented)\New Plant Diseases Dataset(Augmented)\valid"
+# Set PLANT_DATA_ROOT to your local dataset folder, or edit the fallback below.
+DATA_ROOT = os.environ.get(
+    "PLANT_DATA_ROOT",
+    r"E:\archive\New Plant Diseases Dataset(Augmented)\New Plant Diseases Dataset(Augmented)",
+)
+VALID_DIR = os.path.join(DATA_ROOT, "valid")
 
 # ===== 挑选要可视化的图片:重点挑番茄容易混淆的病害类别 =====
 # 格式: (类别文件夹名, 具体图片文件名)

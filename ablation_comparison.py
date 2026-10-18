@@ -10,7 +10,12 @@ from torch.utils.data import DataLoader
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-VALID_DIR = r"E:\archive\New Plant Diseases Dataset(Augmented)\New Plant Diseases Dataset(Augmented)\valid"
+# Set PLANT_DATA_ROOT to your local dataset folder, or edit the fallback below.
+DATA_ROOT = os.environ.get(
+    "PLANT_DATA_ROOT",
+    r"E:\archive\New Plant Diseases Dataset(Augmented)\New Plant Diseases Dataset(Augmented)",
+)
+VALID_DIR = os.path.join(DATA_ROOT, "valid")
 IMG_SIZE = 224
 BATCH_SIZE = 32
 MEAN = [0.485, 0.456, 0.406]

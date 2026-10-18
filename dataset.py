@@ -1,10 +1,16 @@
+import os
 import torch
 from torchvision import datasets, transforms
 from torch.utils.data import DataLoader
 
 # ===== 路径配置（跟explore_data.py保持一致）=====
-TRAIN_DIR = r"E:\archive\New Plant Diseases Dataset(Augmented)\New Plant Diseases Dataset(Augmented)\train"
-VALID_DIR = r"E:\archive\New Plant Diseases Dataset(Augmented)\New Plant Diseases Dataset(Augmented)\valid"
+# Set PLANT_DATA_ROOT to your local dataset folder, or edit the fallback below.
+DATA_ROOT = os.environ.get(
+    "PLANT_DATA_ROOT",
+    r"E:\archive\New Plant Diseases Dataset(Augmented)\New Plant Diseases Dataset(Augmented)",
+)
+TRAIN_DIR = os.path.join(DATA_ROOT, "train")
+VALID_DIR = os.path.join(DATA_ROOT, "valid")
 
 # ===== 图像预处理参数 =====
 IMG_SIZE = 224  # ResNet标准输入尺寸
