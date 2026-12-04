@@ -126,8 +126,10 @@ Training one model for 20 epochs takes about 50 minutes on an RTX 4060 Laptop (8
 - `revision_v3/results/eval_summary.json` — accuracy per model, seed and condition
 - `revision_v3/results/stats.json`, `stats_report.txt` — paired tests and error composition
 - `revision_v3/results/figures/*.png` — figures 1–6 of the paper
-- `revision_v3/split_v3.json` — split definition; each entry is `<subset>/<class>/<file>` relative
-  to `PLANT_DATA_ROOT`; class names are listed in `classes`
+- `revision_v3/split_v3.json` — split definition. `splits.train`, `splits.val` and `splits.test`
+  list images; each entry is the original `<train|valid>/<class>/<file>` path relative to
+  `PLANT_DATA_ROOT` (the new test set draws from both original folders by design), and `classes`
+  fixes the label order
 
 ## Citation
 
