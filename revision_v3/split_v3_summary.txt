@@ -1,0 +1,45 @@
+total files: 87867
+sources: 47032
+train:  61559 images, 32926 sources
+val  :   8698 images,  4702 sources
+test :  17610 images,  9404 sources
+
+class                                                     src  train   val  test
+Apple___Apple_scab                                        630    441    63   126
+Apple___Black_rot                                         621    435    62   124
+Apple___Cedar_apple_rust                                  275    192    28    55
+Apple___healthy                                          1645   1152   164   329
+Blueberry___healthy                                      1502   1052   150   300
+Cherry_(including_sour)___Powdery_mildew                 1052    737   105   210
+Cherry_(including_sour)___healthy                         854    598    85   171
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot        513    359    51   103
+Corn_(maize)___Common_rust_                              2384   1669   238   477
+Corn_(maize)___Northern_Leaf_Blight                       985    690    98   197
+Corn_(maize)___healthy                                   1162    814   116   232
+Grape___Black_rot                                        1180    826   118   236
+Grape___Esca_(Black_Measles)                             1383    968   138   277
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot)               1076    753   108   215
+Grape___healthy                                           423    296    42    85
+Orange___Haunglongbing_(Citrus_greening)                 2513   1759   251   503
+Peach___Bacterial_spot                                   2297   1608   230   459
+Peach___healthy                                           360    252    36    72
+Pepper,_bell___Bacterial_spot                             997    698   100   199
+Pepper,_bell___healthy                                   1477   1034   148   295
+Potato___Early_blight                                    1000    700   100   200
+Potato___Late_blight                                     1000    700   100   200
+Potato___healthy                                          152    107    15    30
+Raspberry___healthy                                       371    260    37    74
+Soybean___healthy                                        2527   1769   253   505
+Squash___Powdery_mildew                                  1835   1284   184   367
+Strawberry___Leaf_scorch                                 1109    776   111   222
+Strawberry___healthy                                      456    319    46    91
+Tomato___Bacterial_spot                                  2127   1489   213   425
+Tomato___Early_blight                                    1000    700   100   200
+Tomato___Late_blight                                     1908   1335   191   382
+Tomato___Leaf_Mold                                        952    667    95   190
+Tomato___Septoria_leaf_spot                              1771   1240   177   354
+Tomato___Spider_mites Two-spotted_spider_mite            1676   1173   168   335
+Tomato___Target_Spot                                     1404    983   140   281
+Tomato___Tomato_Yellow_Leaf_Curl_Virus                   2451   1716   245   490
+Tomato___Tomato_mosaic_virus                              373    261    37    75
+Tomato___healthy                                         1591   1114   159   318

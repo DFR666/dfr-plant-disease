@@ -1,11 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
-title: "Beyond Benchmark Accuracy: Diagnosing and Mitigating Fine-Grained Discrimination Failure in Plant Disease Classification Under Image Degradation"
+title: "Center Loss does not buy robustness: a source-grouped, multi-seed study of fine-grained plant disease classification under image degradation"
 authors:
   - family-names: Dong
     given-names: Fengrui
     affiliation: "Shandong Agricultural University"
+    orcid: "https://orcid.org/0009-0003-2466-3765"
 year: 2026
-version: 1.0.0
+version: 2.0.0
 license: MIT
 repository-code: "https://github.com/DFR666/dfr-plant-disease"

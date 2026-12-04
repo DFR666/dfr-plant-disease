@@ -46,3 +46,12 @@ Thumbs.db
 
 # Generated figures (paper figures Fig1-Fig6 are kept)
 confusion_matrix_baseline.png
+
+# Revision v3 outputs
+revision_v3/runs/
+revision_v3/logs/
+revision_v3/results/parts/
+revision_v3/progress.txt
+revision_v3/manuscript/*.docx
+revision_v3/manuscript/*.pdf
+revision_v3/__pycache__/
