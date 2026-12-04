@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
-title: "Center Loss does not buy robustness: a source-grouped, multi-seed study of fine-grained plant disease classification under image degradation"
+title: "Degradation-matched augmentation restores fine-grained plant disease classification: a source-grouped, multi-seed study"
 authors:
   - family-names: Dong
     given-names: Fengrui

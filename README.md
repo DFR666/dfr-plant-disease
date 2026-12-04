@@ -1,9 +1,9 @@
-# Center Loss does not buy robustness
+# Degradation-matched augmentation restores fine-grained plant disease classification
 
 Code, data split and results for the paper:
 
-> **Center Loss does not buy robustness: a source-grouped, multi-seed study of fine-grained
-> plant disease classification under image degradation**
+> **Degradation-matched augmentation restores fine-grained plant disease classification:
+> a source-grouped, multi-seed study**
 >
 > Fengrui Dong, Shandong Agricultural University
 
@@ -134,8 +134,8 @@ Training one model for 20 epochs takes about 50 minutes on an RTX 4060 Laptop (8
 ## Citation
 
 ```bibtex
-@article{dong2026centerloss,
-  title={Center Loss does not buy robustness: a source-grouped, multi-seed study of fine-grained plant disease classification under image degradation},
+@article{dong2026degaug,
+  title={Degradation-matched augmentation restores fine-grained plant disease classification: a source-grouped, multi-seed study},
   author={Dong, Fengrui},
   year={2026},
   note={Manuscript under review}
